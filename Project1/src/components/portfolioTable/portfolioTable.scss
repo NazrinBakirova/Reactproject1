@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+        font-family: "Poppins", sans-serif;
+}
+
+.portfolio_table{
+      background-color: #F1F1F1;
+      &_items{
+        display: flex;
+        flex-direction: column;
+       padding: 60px 0;
+       align-items: center;
+       gap: 50px;
+
+
+       &_header{
+        font-weight: 600;
+        font-size: 34px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+       }
+
+       &_container{
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+
+        &_card{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 25px;
+            &_img{
+                width: 315px;
+               height: 170px;
+            }
+            &_link{
+                color: black;
+                font-weight: 300;
+                font-size: 18px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-align: center;
+              
+            }
+        }
+       }
+
+      }
+}
+
+
+
+@media (min-width:376px){
+    .portfolio_table{
+       &_items{
+        &_container{
+            gap: 100px;
+               &_card{
+                gap: 40px;
+            &_img{
+               width: 930px;
+               height: 500px; 
+            }
+        }
+        }
+       }
+    }
+}

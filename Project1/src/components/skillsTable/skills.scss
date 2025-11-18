@@ -1,0 +1,71 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.skills_table_container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 27px;
+    padding: 50px 0;
+     
+    &_card{
+        width: 315px;
+        height: 228px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        
+        &_title{
+            font-family: Poppins;
+            font-weight: 600;
+            font-size: 24px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            text-transform: uppercase;
+            padding-top: 20px;
+        }
+        &_desc{
+            font-weight: 400;
+            font-size: 15px;
+            line-height: 200%;
+            letter-spacing: 0%;
+
+        }
+    }
+}
+
+@media (min-width:376px) {
+    .skills_table{
+        display: flex;
+        justify-content: space-around;
+    }
+    .skills_table_container{
+        flex-direction: row;
+        justify-content: space-around;
+     
+         height: 260px;
+         width: 1370px;
+        margin: 60px 0;
+        &_card{
+         width: 370px;
+         height: 258px;
+         transition: transform 0.5s ;
+        &_desc{
+            font-size: 17px;
+        }
+
+
+          &:hover{
+            text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2);
+          
+            margin-bottom: 20px;
+        }
+
+        }
+      
+    }
+}

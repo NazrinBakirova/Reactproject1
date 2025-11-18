@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     
+}
+
+.footer_items{
+    padding: 50px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    font-family: "Poppins", sans-serif;
+    &_title{
+   font-weight: 600;
+   font-size: 34px;
+   line-height: 100%;
+   letter-spacing: 0%;
+   text-align: center;
+   color: #070707;
+    }
+    &_text{
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 25px;
+        letter-spacing: 0%;
+        text-align: center;
+    }
+    &_btn{
+        width: 180.5px;
+        height: 42px;
+        background-color:  #070707;
+        color: white;
+        font-size: 18px;
+        font-weight: 400;
+        border: none;
+        border-radius: 40px;
+        cursor: pointer;
+    }
+
+    &_media{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding-top: 40px;
+        gap: 20px;
+        &_imgs{
+            display: flex;
+            gap: 55px;
+        }
+        &_desc{
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 20px;
+            letter-spacing: 0%;
+            color: #828282;
+        }
+    }
+}
+
+@media (min-width:376px){
+    .footer_items{
+        padding: 90px 0;
+        gap: 30px;
+        &_media{
+            gap: 35px;
+            padding-top: 50px;
+        }
+    }
+}
